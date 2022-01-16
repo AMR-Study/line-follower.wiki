@@ -8,6 +8,7 @@ Welcome to the LineTracing wiki!
 
 # Firmware
 * [[Firmware Configuration]]
+* [[Ethernet]]
 * [[Motors]]
 
 
@@ -19,6 +20,7 @@ Welcome to the LineTracing wiki!
 <br>
 
 # Software
+* [[Camera]]
 
 <br>
 
