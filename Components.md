@@ -11,6 +11,9 @@ Spec : [https://developer.nvidia.com/embedded/jetson-nano-developer-kit](https:/
 
 ## Control Board
 
+### 1) myCortex-STM32F4
+
+### 2) ...
 
 <br>
 
