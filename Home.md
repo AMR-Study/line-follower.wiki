@@ -1,4 +1,15 @@
 Welcome to the LineTracing wiki!
 
-## Getting started
-* [[Study]]
+
+# Hardware
+* [[Components]]
+
+
+# Computer Vision
+
+
+
+# Firmware
+
+
+# ROS
