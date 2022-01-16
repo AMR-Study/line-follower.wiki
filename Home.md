@@ -6,14 +6,6 @@ Welcome to the LineTracing wiki!
 
 <br>
 
-# Computer Vision
-* [[CV Configuration]]
-* [[OpenCV]]
-* [[YOLOv5]]
-
-
-<br>
-
 # Firmware
 * [[Firmware Configuration]]
 * [[Motors]]
@@ -23,5 +15,16 @@ Welcome to the LineTracing wiki!
 
 # ROS
 * [[ROS Configuration]]
+
+<br>
+
+# Software
+
+<br>
+
+# Computer Vision
+* [[CV Configuration]]
+* [[OpenCV]]
+* [[YOLOv5]]
 
 <br>
