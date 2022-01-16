@@ -31,7 +31,9 @@ spec :
 
 ### Tank kit
 
-spec : https://www.banggood.com/3V-9V-DIY-Shock-Absorbed-Smart-Robot-Tank-Chassis-Crawler-Car-Kit-With-260-Motor-p-1184648.html
+![](https://imgaz2.staticbg.com/thumb/large/oaupload/banggood/images/52/D3/c2e9c6c2-ae22-4a96-871f-5c86eeb25e08.jpg.webp)
+
+spec & buy : https://www.banggood.com/3V-9V-DIY-Shock-Absorbed-Smart-Robot-Tank-Chassis-Crawler-Car-Kit-With-260-Motor-p-1184648.html
 
 <br>
 
