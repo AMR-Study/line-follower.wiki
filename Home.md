@@ -8,13 +8,16 @@ Welcome to the LineTracing wiki!
 
 # Computer Vision
 * [[CV Configuration]]
-* [[YOLOv5]]
 * [[OpenCV]]
+* [[YOLOv5]]
+
 
 <br>
 
 # Firmware
 * [[Firmware Configuration]]
+* [[Motors]]
+
 
 <br>
 
