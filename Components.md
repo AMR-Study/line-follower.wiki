@@ -14,11 +14,26 @@ buy : https://www.devicemart.co.kr/goods/view?no=12513656
 
 ## Control Board
 
-### 1) myCortex-STM32F4
+### 1) NUCLEO-F429ZI based on Arm Cortex-M4(STM32F4)
 
-![](https://www.devicemart.co.kr/data/collect_img/kind_0/goods/large/1153838.jpg)
+![](https://media.digikey.com/Photos/STMicro%20Photos/NUCLEO-F429ZI.jpg?1642343763)
 
+[User Manual](https://www.st.com/resource/en/user_manual/dm00244518-stm32-nucleo-144-boards-stmicroelectronics.pdf)
+<br><br>
 spec : 
+<br>
+STM32 LQFP144 (Arm Coretex-M4) 
+<br>
+32.768 kHz crystal OSC ([What is OSC?](https://blog.naver.com/PostView.naver?blogId=lagrange0115&logNo=222447422392&parentCategoryNo=&categoryNo=13&viewDate=&isShowPopularPosts=false&from=postView)) 
+<br>
+Ethernet With IEEE 802.3 , RJ45 
+<br>
+Support System : Linux 64-bit, Windows 10, mac
+<br>
+Power Supply : DC 5V USB - micro AB or Type-C
+<br>
+IDE : CUBE IDE (made by STM)
+<br>
 
 
 ### 2) ...
