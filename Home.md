@@ -9,7 +9,7 @@ Welcome to the LineTracing wiki!
 # Computer Vision
 * [[CV Configuration]]
 * [[YOLOv5]]
-* [[openCV]]
+* [[OpenCV]]
 
 <br>
 
