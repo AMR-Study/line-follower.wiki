@@ -17,7 +17,9 @@ buy : https://www.devicemart.co.kr/goods/view?no=12513656
 ### 1) NUCLEO-F429ZI based on Arm Cortex-M4(STM32F4)
 
 ![](https://media.digikey.com/Photos/STMicro%20Photos/NUCLEO-F429ZI.jpg?1642343763)
+<br>
 [BUY](https://www.devicemart.co.kr/goods/view?no=1361243)
+<br>
 [User Manual](https://www.st.com/resource/en/user_manual/dm00244518-stm32-nucleo-144-boards-stmicroelectronics.pdf)
 <br><br>
 spec 
