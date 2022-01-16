@@ -22,17 +22,17 @@ buy : https://www.devicemart.co.kr/goods/view?no=12513656
 <br><br>
 spec 
 <br>
-* STM32 LQFP144 (Arm Coretex-M4) 
+STM32 LQFP144 (Arm Coretex-M4) 
 <br>
-* 32.768 kHz crystal OSC ([What is OSC?](https://blog.naver.com/PostView.naver?blogId=lagrange0115&logNo=222447422392&parentCategoryNo=&categoryNo=13&viewDate=&isShowPopularPosts=false&from=postView)) 
+32.768 kHz crystal OSC ([What is OSC?](https://blog.naver.com/PostView.naver?blogId=lagrange0115&logNo=222447422392&parentCategoryNo=&categoryNo=13&viewDate=&isShowPopularPosts=false&from=postView)) 
 <br>
-* Ethernet With IEEE 802.3 , RJ45 
+Ethernet With IEEE 802.3 , RJ45 
 <br>
-* Support System : Linux 64-bit, Windows 10, mac
+Support System : Linux 64-bit, Windows 10, mac
 <br>
-* Power Supply : DC 5V USB - micro AB or Type-C
+Power Supply : DC 5V USB - micro AB or Type-C
 <br>
-* IDE : CUBE IDE (made by STM)
+IDE : CUBE IDE (made by STM)
 <br>
 
 
