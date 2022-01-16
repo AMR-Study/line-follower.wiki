@@ -24,7 +24,7 @@ buy : https://www.devicemart.co.kr/goods/view?no=12513656
 <br><br>
 spec 
 <br>
-STM32 LQFP144 (Arm Coretex-M4) 
+STM32 LQFP144 ([ARM CORETEX-M4](https://www.engr.scu.edu/~dlewis/book3/docs/Cortex-M4%20Proc%20Tech%20Ref%20Manual.pdf)) 
 <br>
 32.768 kHz crystal OSC ([What is OSC?](https://blog.naver.com/PostView.naver?blogId=lagrange0115&logNo=222447422392&parentCategoryNo=&categoryNo=13&viewDate=&isShowPopularPosts=false&from=postView)) 
 <br>
