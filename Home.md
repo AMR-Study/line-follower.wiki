@@ -7,6 +7,7 @@ Welcome to the LineTracing wiki!
 <br>
 
 # Firmware
+* [[IDE Configuration]]
 * [[Firmware Configuration]]
 * [[Ethernet]]
 * [[Motors]]
