@@ -16,3 +16,6 @@ IDE project Option
 * GPIO : 
 * Interrupt : 
 * etc...
+
+## 5. CPU Specification Setting
+* etc..
