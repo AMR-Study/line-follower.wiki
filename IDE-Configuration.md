@@ -11,3 +11,8 @@ IDE project Option
 
 ## 3. Board Select
 * dd
+
+## 4. GPIO Pin Configuration
+* GPIO : 
+* Interrupt : 
+* etc...
