@@ -32,3 +32,7 @@ Welcome to the LineTracing wiki!
 * [[YOLOv5]]
 
 <br>
+
+# Manual
+* Board
+* Motor
