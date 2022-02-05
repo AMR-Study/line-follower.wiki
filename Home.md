@@ -35,4 +35,4 @@ Welcome to the LineTracing wiki!
 
 # Manual
 * [[Board]]
-* Motor
+* [[Motor]]
