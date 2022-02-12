@@ -3,7 +3,7 @@ Welcome to the LineTracing wiki!
 
 # Hardware
 * [[Components]]
-* [[F429ZI Pin Map]]
+* [[Pin Map]]
 
 <br>
 
