@@ -3,6 +3,7 @@ Welcome to the LineTracing wiki!
 
 # Hardware
 * [[Components]]
+* [[Pin Map]]
 
 <br>
 
