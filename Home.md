@@ -13,6 +13,7 @@ Welcome to the LineTracing wiki!
 * [[Ethernet]]
 * [[Motors]]
 * [[External Link]]
+* [[Debug Report]]
 
 <br>
 
