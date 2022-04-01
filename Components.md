@@ -54,3 +54,16 @@ spec & buy : https://www.banggood.com/3V-9V-DIY-Shock-Absorbed-Smart-Robot-Tank-
 
 <br>
 
+
+### Mecanum Wheel Robot Car kit
+
+![](https://ae01.alicdn.com/kf/H4b59ce843b54408d8d67eb2cba3d007dP.jpg)
+
+buy : [https://ko.aliexpress.com/item/4001084241161.html](https://ko.aliexpress.com/item/4001084241161.html)
+
+manual : [https://github.com/MoebiusTech/MecanumRobot-Arduino-Uno/blob/master/80mm%20Mecanum%20Wheel%20Car%20Installation%20Manual.pdf](https://github.com/MoebiusTech/MecanumRobot-Arduino-Uno/blob/master/80mm%20Mecanum%20Wheel%20Car%20Installation%20Manual.pdf)
+
+<br>
+
+
+
